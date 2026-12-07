@@ -1,17 +1,17 @@
 {
   "source_repository": "https://github.com/theticketfairy/agent-skills",
-  "source_commit": "186567788b4881e5c37fadc69132756dd3c02bda",
+  "source_commit": "657cd29f9bc8031fba0aae39004a6271872921b8",
   "uncommitted_source": false,
   "skills": [
     {
       "name": "connect-organiser-account",
       "source_path": "skills/connect-organiser-account/SKILL.md",
-      "sha256": "896796d4470c524fb3da0def45f9bd0c5eb32c23820abe1ebcc6ec3c6dd08db5"
+      "sha256": "27d8b65447970f223cd1235d8fb0b7b7589a14e8adc8ce5cb2406a94caaf3289"
     },
     {
       "name": "manage-events-with-the-cli",
       "source_path": "skills/manage-events-with-the-cli/SKILL.md",
-      "sha256": "b18faf2304d54b2abbfd694b7bf17ae8a2fe757816ba49d8c7cb763123694a80"
+      "sha256": "1ad802200cc702eded1567e149dc976a24721fdd32760cedced46a39ad9f06a7"
     },
     {
       "name": "answer-ticketfairy-questions",
@@ -21,12 +21,12 @@
     {
       "name": "build-with-the-ticketfairy-api",
       "source_path": "skills/build-with-the-ticketfairy-api/SKILL.md",
-      "sha256": "df375d5becf70c9c31fdbac367a461bf1ddaa44e0f33848a204e7b90514c81aa"
+      "sha256": "c2ae64abc492641becab31bd4acd691dffe0eec36d1fce6fa8d8addc6e8d25df"
     },
     {
       "name": "connect-ticketfairy-integrations",
       "source_path": "skills/connect-ticketfairy-integrations/SKILL.md",
-      "sha256": "7290e88cdbb46c48fa9ba01e18601d0a3dcaeb03e1febeb485780cd42781bca6"
+      "sha256": "32b1c37ca939a46fcaf9b75f7e87e4e195b89ca64bf279f5de1d554f0b202bed"
     }
   ]
 }
