@@ -1,6 +1,6 @@
 {
   "source_repository": "https://github.com/theticketfairy/agent-skills",
-  "source_commit": "186567788b4881e5c37fadc69132756dd3c02bda",
+  "source_commit": "b55dbef07dafa3a90c6a639ed0f9040f4e251d9f",
   "uncommitted_source": false,
   "skills": [
     {
@@ -21,12 +21,12 @@
     {
       "name": "build-with-the-ticketfairy-api",
       "source_path": "skills/build-with-the-ticketfairy-api/SKILL.md",
-      "sha256": "df375d5becf70c9c31fdbac367a461bf1ddaa44e0f33848a204e7b90514c81aa"
+      "sha256": "511b80a9c5b2593369236253c2a7023329d8b6cbf06dd879011b4d884be25b78"
     },
     {
       "name": "connect-ticketfairy-integrations",
       "source_path": "skills/connect-ticketfairy-integrations/SKILL.md",
-      "sha256": "7290e88cdbb46c48fa9ba01e18601d0a3dcaeb03e1febeb485780cd42781bca6"
+      "sha256": "301694cf0e00e44804ec253ad61e46aae74ad0a9c9877c13f845e719a75311ee"
     }
   ]
 }
